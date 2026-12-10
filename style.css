@@ -564,3 +564,39 @@ li {
   aspect-ratio: 16 / 9;
   border: 0;
 }
+
+
+@media (max-width: 768px) {
+  /* --- ヒーロービュー --- */
+  .hero {
+    flex-direction: column;      /* 左右並びを縦積みに変更 */
+    align-items: stretch;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 26px;             /* 「ゲーム制作」が途中で改行されないサイズに調整 */
+    line-height: 1.4;
+  }
+
+  .grid-item span {
+    display: none;               /* スマホではサムネイル下のテキストを非表示にする */
+  }
+
+  /* --- Aboutカード --- */
+  .about-card {
+    flex-direction: column;      /* 左右2カラムを縦積みに変更 */
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .about-left {
+    flex: none;                  /* PC用の幅300px固定を解除 */
+    width: 100%;
+    padding-right: 0;
+    padding-bottom: 20px;
+    border-right: none;          /* 右側の縦線を消す */
+    border-bottom: 1px solid #eeeeee; /* 代わりに下側に横区切り線を入れる */
+  }
+}
