@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shunsuke Kita | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="site-title">SHUNSUKE KITA</a>
+
+      <nav class="site-nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#works" class="nav-link">Works</a>
+      </nav>
+    </div>
+    
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-tag">Programing・Research・Music</p>
+        <h1>ゲーム制作<br>研究開発<br>音楽制作</h1>
+        <p class="hero-lead">
+          幅広い興味・経験を活かし<br>楽しさを生み出すエンジニアを目指します
+        </p>
+        <a href="#works" class="hero-btn">制作物一覧へ</a>
+      </div>
+
+      <div class="hero-grid">
+        <a href="#work-1" class="grid-item">
+          <img src="images/music-work1.png" alt="音楽・演奏可視化システム">
+          <span>音楽・演奏可視化システム</span>
+        </a>
+        <a href="#work-3" class="grid-item">
+          <img src="images/music-work2.png" alt="シンセサイザー×機械学習">
+          <span>シンセサイザー×機械学習</span>
+        </a>
+        <a href="#work-2" class="grid-item">
+          <img src="images/game-work1.png" alt="2Dアドベンチャーゲーム">
+          <span>2Dアドベンチャーゲーム</span>
+        </a>
+        <a href="#work-4" class="grid-item">
+          <img src="images/game-work2.png" alt="パズル×戦闘ゲーム">
+          <span>パズル×戦闘ゲーム</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+
+      <div class="about-card">
+        <div class="about-left">
+          <img src="images/avatar.jpg" alt="プロフィールアイコン" class="about-avatar">
+          <h3 class="abour-name">喜多 駿介</h3>
+          <p class="about-name-en">Shunsuke Kita</p>
+          <a href="https://github.com/kit-sh" class="about-link">GitHub</a>
+          <p class="abour-meta">京都大学大学院 人間・環境学研究科 人間・環境学専攻 修士1回生</p>
+
+          <ul class="history-list">
+            <li><span class="history-date">2016.04</span>大阪星光学院中学校 入学</li>
+            <li class="history-desc">数学研究部でゲーム制作を始める</li>
+            <li><span class="history-date">2019.04</span>大阪星光学院高等学校 入学</li>
+            <li class="history-desc">機械学習や演奏の可視化など、ゲーム以外の分野にも取り組む</li>
+            <li><span class="history-date">2022.04</span>京都大学 総合人間学部 入学</li>
+            <li class="history-desc">作曲サークルで本格的に音楽制作・発表</li>
+            <li class="history-desc">情報・メディア系の研究室に所属</li>
+            <li><span class="history-date">2026.04</span>京都大学大学院 入学</li>
+            <li><span class="history-date">2026.08</span>株式会社カプコン サウンドプログラマー 3daysインターンシップ</li>
+          </ul>
+        </div>
+
+
+        <div class="about-right">
+          <h3>自己紹介</h3>
+          <div class="about-text">
+            <p>中学・高校時代は部活でゲーム制作、大学時代には音楽制作（DTM）に打ち込みました。また、模試や教材の品質管理にも関わりました。</p>
+            <p>ずっと共通していたことは、誰かを楽しませたいという気持ちと、ゲームと音楽、勉強が好きな気持ちです。</p>
+            <p>それらの経験を活かして、<strong>サウンドに詳しい・サウンドスタッフの気持ちがわかるエンジニア</strong>を目指し、楽しいコンテンツを作ることに貢献したいと思っています。</p>
+          </div>
+
+          <hr class="about-divider">
+
+          <dl class="about-details">
+            <div class="detail-row">
+              <dt>興味のある分野</dt>
+              <dd>
+                <ul class="tag-list is-small">
+                  <li class="tag">ゲーム制作</li>
+                  <li class="tag">ツール制作</li>
+                  <li class="tag">研究開発</li>
+                  <li class="tag">DTM</li>
+                  <li class="tag">文章を書くこと</li>
+                </ul>
+              </dd>
+            </div>
+
+            <div class="detail-row">
+              <dt>興味のある技術</dt>
+              <dd>
+                <ul class="tag-list is-small">
+                  <li class="tag">機械学習</li>
+                  <li class="tag">知識蒸留</li>
+                  <li class="tag">Sonification（データの可聴化）</li>
+                  <li class="tag">音楽の可視化</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+
+          <ul class="cert-list">
+            <li>基本情報技術者</li>
+            <li>TOEIC 905</li>
+          </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-card">
+        <div class="skill-group">
+          <h3>Langages</h3>
+          <ul class="tag-list">
+            <li class="tag is-main">C++</li>
+            <li class="tag is-main">Python</li>
+            <li class="tag">Ruby</li>
+            <li class="tag">C#</li>
+            <li class="tag lessor">Java</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Frameworks</h3>
+          <ul class="tag-list">
+            <li class="tag is-main">PyTorch</li>
+            <li class="tag is-main">DXライブラリ</li>
+            <li class="tag">JUCE</li>
+            <li class="tag">Unity</li>
+            <li class="tag">TouchDesigner</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Tools &amp; DAW</h3>
+          <ul class="tag-list">
+            <li class="tag is-main">Git / GitHub</li>
+            <li class="tag is-main">FL STUDIO</li>
+            <li class="tag is-main">Bitwig</li>
+            <li class="tag is-main">Essentia</li>
+            <li class="tag">Visual Studio Code</li>
+            <li class="tag">CLion</li>
+        </div>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2>制作物</h2>
+
+      <div class="filter-controls">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn" data-filter="programming">プログラミング</button>
+          <button type="button" class="filter-btn" data-filter="research">研究開発</button>
+          <button type="button" class="filter-btn" data-filter="music">音楽</button>
+        </div>
+        <button type="button" class="clear-btn" id="clear-filters" disabled>すべて表示（選択解除）</button>
+      </div>
+
+      <!-- 1作品分のブロック -->
+      <article class="work-card" id="work-1" data-tags="research music programming">
+        <div class="work-header">
+          <h3>音楽・演奏可視化システム</h3>
+          <span class="work-meta">個人制作 / 2025年8月〜12月（約5ヶ月）　</span>
+          <span class="work-meta">卒業研究（学部）</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">Python</li>
+            <li class="tag">TouchDesigner</li>
+            <li class="tag">Essentia</li>
+            <li class="tag">OpenSoundControll</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work1-thumb.png" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          音声を入力してリアルタイムに可視化するシステムです。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>リアルタイム性とピッチ判定の精度を両立するため、フレームサイズの調整を行いました。</li>
+          <li>音楽を視覚だけでも楽しめるようにするため、心理学の知見なども踏まえビジュアルを試行錯誤しました。</li>
+        </ul>
+
+        <div class="work-links no-print">
+          <a href="https://youtu.be/Bed0M8VIAAs" target="_blank" rel="noopener">デモ動画を見る</a>
+        </div>
+      </article>
+
+
+
+      <article class="work-card" id="work-2" data-tags="programming">
+        <div class="work-header">
+          <h3>2Dアドベンチャーゲーム</h3>
+          <span class="work-meta">個人制作 / 2017年12月〜2018年11月（約1年）　</span>
+          <span class="work-meta">担当範囲 : 企画、プログラミング、イラスト</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">C/C++</li>
+            <li class="tag">DXライブラリ</li>
+            <li class="tag">Visual Studio</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work2-thumb.jpg" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          キャラクターを操作して、マップを探索したり敵を攻撃したりして、5種類いるボスを倒すことを目指すゲームです。
+          オープンワールド型のゲームに着想を得て、できる範囲で広いマップを実装しどこからでもゲームを進められるようにしました。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>時間の概念を作り時刻によってマップの見た目が変化するようにしたり、体温のパラメータを作りマップの種類や時刻によって変化するようにするなど、実装してみたかった要素を余すことなく盛り込みました。</li>
+          <li>砂漠のマップであれば夕方には夕焼けで赤くなるというように、明暗だけではなく時間の経過が伝わりやすくなるような工夫をグラフィック面でも行いました。</li>
+          <li>各要素の実装に加え、見やすいグラフィックスや敵の自動スポーンのバランス調整などに苦労しました。</li>
+        </ul>
+      </article>
+
+      <article class="work-card" id="work-2" data-tags="programming music">
+        <div class="work-header">
+          <h3>シンセサイザー</h3>
+          <span class="work-meta">個人制作 / 2026年10月〜2026年12月（約3ヶ月）　</span>
+          <span class="work-meta">担当範囲 : 企画、プログラミング</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">C++</li>
+            <li class="tag">JUCE</li>
+            <li class="tag">ONNX Runtime</li>
+            <li class="tag">PyTorch</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work3-thumb.png" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          学習済みニューラルネットワーク（ONNX）で波形を生成する、モノフォニックのソフトウェアシンセサイザーです。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>モデルのゆらぎを利用した魅力的な音を作るため、学習にあたって適切な課題を試行錯誤しました。</li>
+          <li>機械学習モデルを組み込み推論するにあたり、クラッシュ等が起きないように細心の注意をはらいました。</li>
+        </ul>
+
+        <div class="work-links no-print">
+          <a href="https://youtu.be/p0CDdE5XAfU" target="_blank" rel="noopener">デモ動画を見る</a>
+        </div>
+      </article>
+
+      <article class="work-card" id="work-2" data-tags="programming">
+        <div class="work-header">
+          <h3>2D縦スクロールアクションゲーム</h3>
+          <span class="work-meta">個人制作 / 2016年11月〜2026年11月（約1年）　</span>
+          <span class="work-meta">担当範囲 : 企画、プログラミング、イラスト</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">C/C++</li>
+            <li class="tag">DXライブラリ</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work4-thumb.jpg" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          シンプルな縦スクロールアクションゲームです。マップ内にあるチェックポイントをプレイ前に決めた難易度に応じた数通過するとクリアになります。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>初めて制作したゲームで、プログラミングの基礎やライブラリの使い方などをすべて作る中で学んでいきました。</li>
+          <li>自分一人でテストプレイをしていると難易度の調整が難しく、部活動の先輩にプレイしていただいたりしてフィードバックをもらい、バランスを調整しました。</li>
+        </ul>
+      </article>
+
+
+      <article class="work-card" id="work-2" data-tags="programming music">
+        <div class="work-header">
+          <h3>パズル×戦闘ゲーム</h3>
+          <span class="work-meta">共同制作(2人) / 2026年6月〜（制作中）　</span>
+          <span class="work-meta">担当範囲 : 一部プログラミング、BGM・効果音制作</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">C#</li>
+            <li class="tag">Unity</li>
+            <li class="tag">GitHub</li>
+            <li class="tag">FL STUDIO</li>
+            <li class="tag">Bitwig</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work5-thumb.png" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          駒を配置していき、毎ターン攻撃してくる敵を自分の体力が無くなる前に倒すゲームです。囲碁のように敵を囲んで破壊することができるようにし、戦略の幅を広げています。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>共同でゲームを作るためにGitHubの使い方を勉強し、情報共有の重要さを学びました。</li>
+          <li>ゲームに合うサウンドを0から作成することや、実際に場面に合うように鳴らすことの難しさ、楽しさを経験できました。</li>
+        </ul>
+      </article>
+
+
+
+
+      <article class="work-card" id="work-2" data-tags="music">
+        <div class="work-header">
+          <h3>オリジナル曲</h3>
+          <span class="work-meta">個人制作　</span>
+          <span class="work-meta">担当範囲 : 作詞、作曲、編曲</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">FL STUDIO</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/qnF1F2V3VDo?si=rxYTgNTS5GJXoOU0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <p class="work-summary">
+          これまでに制作したオリジナル楽曲の一部です。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>作曲やDTMをするサークルに入り、サークル内のコンピレーションアルバムに参加したり、個人でインターネットで発表したりすることに現在まで取り組んでいます。</li>
+          <li>特に力を入れた経験としてはユニットでフルアルバムを制作したことで、楽曲制作や販売だけでなく、コンセプトの決定、ジャケットなどを含めた商品の生産、販売するに足るクオリティにするためのMix、マスタリングの試行錯誤など様々な経験をすることができました。</li>
+        </ul>
+      </article>
+
+      <article class="work-card" id="work-1" data-tags="research music programming">
+        <div class="work-header">
+          <h3>視覚で楽しめるピアノ</h3>
+          <span class="work-meta">個人制作 / 2020年12月〜2021年1月（約2ヶ月）　</span>
+          <span class="work-meta">第3回中高生情報学研究コンテスト 応募作品(中高生研究賞奨励賞・初等中等教育委員会 委員長賞)</span>
+        </div>
+
+        <div class="work-tech-area">
+          <ul class="tag-list is-small">
+            <li class="tag">C#</li>
+            <li class="tag">Unity</li>
+          </ul>
+        </div>
+
+        <!-- PDFでも見える静止画（スクショや構成図） -->
+        <img src="images/work6-thumb.png" alt="作品のプレイ画面スクリーンショット" class="work-image">
+
+        <p class="work-summary">
+          MIDIキーボードと組み合わせて、弾いた鍵盤に応じて音ではなく映像を表示させるソフトウェアです。聴覚に障がいのある人でも演奏を楽しめるようにすることを目指して開発しました。<br>
+          卒業研究の原型になっています。
+        </p>
+
+        
+
+        <h4>工夫した点・苦労した点</h4>
+        <ul>
+          <li>12音に一つずつ当てはめた映像が、和音のように同時に再生されてもうまく重なり綺麗に見えるように調整を重ねました。</li>
+          <li>実際の楽器演奏と同様に強弱を表現できるようにするため、映像は円周に沿って現れるパーティクルのようなものとし、ベロシティに応じて沿う円周の半径を変化するようにしました。</li>
+        </ul>
+
+        <div class="work-links no-print">
+          <a href="https://sites.google.com/view/83taikaiposter/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0#h.y0rfobepgh17" target="_blank" rel="noopener">デモ動画・ポスターを見る</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p>© 2026 Shunsuke Kita</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

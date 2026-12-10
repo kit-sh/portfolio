@@ -1,0 +1,566 @@
+/* 基本設定（画面表示） */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #222222;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-nav a{
+  text-decoration: none;
+  color: #222222;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+}
+
+
+.hero {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1; /* 左側の幅を自動調整 */
+}
+
+.hero-tag {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #2563eb;
+  border-radius: 4px;
+}
+
+.hero-content h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+}
+
+.hero-lead {
+  margin: 0 0 20px;
+  font-size: 15px;
+  color: #444444;
+  line-height: 1.7;
+}
+
+
+.hero-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #222222;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0px;
+  font-size: 14px;
+}
+
+.hero-btn:hover {
+  background-color: #2563eb;
+}
+
+.hero-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.grid-item {
+  display: block;
+  text-decoration: none;
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 0px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.grid-item.featured {
+  border: 2px solid #2563eb;
+}
+
+.grid-item:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+}
+
+.grid-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.grid-item span {
+  display: block;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+.container,
+.site-footer {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.site-header p {
+  margin: 0;
+  color: #555555;
+}
+
+h2 {
+  margin: 48px 0 16px;
+  font-size: 22px;
+  padding-left: 10px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+h4 {
+  margin: 16px 0 8px;
+  font-size: 16px;
+}
+
+.about-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 28px 32px;
+}
+
+/* 左カラム（幅を260pxに固定し、右側に薄い区切り線を入れる） */
+.about-left {
+  flex: 0 0 300px;
+  padding-right: 24px;
+  border-right: 1px solid #eeeeee;
+}
+
+.about-avatar {
+  display: block;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+}
+
+.about-name {
+  margin: 0;
+  font-size: 20px;
+}
+
+.about-en {
+  margin: 2px 0 8px;
+  font-size: 13px;
+  color: #666666;
+}
+
+.about-link {
+  margin: 2px 0 8px;
+  font-size: 15px;
+  color: #2563eb;
+}
+
+.about-role {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: #444444;
+  line-height: 1.5;
+}
+
+/* 左カラム内のコンパクトな経歴リスト */
+.history-list {
+  margin: 0 0 18px;
+  padding: 14px 0 0;
+  border-top: 1px solid #eeeeee;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.history-list li {
+  margin-bottom: 6px;
+  display: flex;
+  gap: 8px;
+}
+
+.history-date {
+  color: #666666;
+  font-weight: bold;
+  min-width: 64px;
+}
+
+.history-desc {
+  padding: 0 12px 0;
+  color: #666666;
+}
+
+.cert-list {
+  margin: 0 0 18px;
+  padding: 14px 20px 0;
+  border-top: 1px solid #eeeeee;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.cert-list li {
+  margin-bottom: 6px;
+  display: list-item;
+  gap: 8px;
+}
+
+
+
+
+.about-right {
+  flex: 1;
+}
+
+.about-right h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #222222;
+}
+
+.about-right h4:not(:first-child) {
+  margin-top: 20px;
+}
+
+.about-text p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333333; /* 真っ黒を避けて読みやすくする */
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* 紹介文とリストの間の区切り線 */
+.about-divider {
+  border: 0;
+  border-top: 1px solid #f0f0f0;
+  margin: 24px 0;
+}
+
+/* 興味のある分野・技術のレイアウト */
+.about-details {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.detail-row dt {
+  width: 130px; /* ラベルの横幅を揃えることで右側の開始位置がピタッと揃う */
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #555555;
+}
+
+.detail-row dd {
+  margin: 0;
+  flex: 1;
+}
+
+
+.skill-card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 0px;
+  padding: 24px;
+}
+
+.skill-group {
+  margin-bottom: 20px;
+}
+
+.skill-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.skill-group h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: #555555;
+}
+
+/* タグを横並び＆自動折り返しにする */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 通常のタグ */
+.tag {
+  padding: 6px 14px;
+  font-size: 14px;
+  color: #333333;
+  background-color: #f3f4f6;
+  border: 1px solid #93c5fd;
+  border-radius: 999px; /* 999pxにすると両端が綺麗な半円（ピル型）になる */
+}
+
+/* 主力スキルのタグ（色と枠線で強調） */
+.tag.is-main {
+  color: #2563eb;
+  background-color: #eff6ff;
+  border-color: #93c5fd;
+  font-weight: bold;
+}
+
+.tag.lessor {
+  color: #333333;
+  background-color: #f3f4f6;
+  border-color: #e5e7eb;
+}
+
+.tag-legend {
+  margin: 18px 0 0;
+  font-size: 12px;
+  color: #666666;
+}
+
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 6px 16px;
+  font-size: 14px;
+  color: #444444;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+/* 選択中（複数選択OK） */
+.filter-btn.is-active {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* 選択解除ボタン */
+.clear-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  color: #2563eb;
+  background-color: transparent;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clear-btn:hover:not(:disabled) {
+  background-color: #eff6ff;
+}
+
+/* 何も選択されていないときは薄くする */
+.clear-btn:disabled {
+  color: #aaaaaa;
+  border-color: #e5e7eb;
+  cursor: default;
+}
+
+/* 非表示のカード */
+.work-card.is-hidden {
+  display: none;
+}
+
+/* 作品カード */
+.work-card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 0px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.work-header {
+  margin-bottom: 14px;
+}
+
+.work-meta {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.work-image {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 0px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.work-summary{
+  margin: 0 0 12px;
+}
+
+.work-tech-area {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  margin-bottom: 16px;
+}
+
+.work-tech-label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #555555;
+}
+
+.tag-list.is-small {
+  gap: 6px;
+}
+
+.tag-list.is-small .tag {
+  padding: 3px 10px;
+  font-size: 12px;
+  background-color: #ffffff;
+  border-color: #2563eb;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* リンクボタン */
+.work-links {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.work-links a {
+  display: inline-block;
+  padding: 8px 14px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #2563eb;
+  border-radius: 0px;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.work-links a:hover {
+  background-color: #2563eb;
+}
+
+.video-wrapper {
+  width: 100%;
+  margin: 16px 0;
+  border-radius: 6px;
+  background-color: #000000;
+}
+
+.video-wrapper iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
